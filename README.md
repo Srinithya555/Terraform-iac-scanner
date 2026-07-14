@@ -183,7 +183,7 @@ visible `Action:* Resource:*` wildcards.
   re-tested to confirm both the fix and that it didn't break legitimate
   multi-line lists.
 
-## Limitations (real ones, not hedging)
+## Limitations
 
 - **Not a full HCL parser.** Values built through Terraform's expression
   language — ternaries, function calls (other than the specific
